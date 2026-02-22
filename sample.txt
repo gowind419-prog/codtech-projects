@@ -1,0 +1,2 @@
+Hello, this is the initial content.
+This is newly appended text.
